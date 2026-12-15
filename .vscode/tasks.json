@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Запустить сайт", "type": "shell", "command": "npm install && npm run dev", "problemMatcher": [], "group": { "kind": "build", "isDefault": true } },
+    { "label": "Собрать сайт", "type": "shell", "command": "npm run build", "problemMatcher": [] }
+  ]
+}
